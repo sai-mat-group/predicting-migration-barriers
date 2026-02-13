@@ -1,6 +1,6 @@
 # Predicting Migration Barriers
 
-This repository contains the trained models that are part of the manuscript, "Leveraging transfer learning for accurate estimation of ionic migration barriers in solids" by Reshma Devi, Keith Butler, and Gopalakrishnan Sai Gautam. The manuscript is currently under review, but a pre-print is available on [arXiv](https://arxiv.org/abs/2508.06436). The models in this repository are built on the [Migration Barrier Dataset](https://github.com/sai-mat-group/migration-barrier-dataset/tree/main). 
+This repository contains the trained models that are part of the manuscript, "Leveraging transfer learning for accurate estimation of ionic migration barriers in solids" by Reshma Devi, Keith Butler, and Gopalakrishnan Sai Gautam. The manuscript is currently available at this [DoI](https://doi.org/10.1038/s41524-026-01972-8), with a pre-print available on [arXiv](https://arxiv.org/abs/2508.06436). The models in this repository are built on the [Migration Barrier Dataset](https://github.com/sai-mat-group/migration-barrier-dataset/tree/main), which is also available on [Zenodo](https://doi.org/10.5281/zenodo.17240095) with an associated publication at [DoI](https://doi.org/10.1038/s41597-025-06196-x). 
 
 ## Repository Structure
 
@@ -15,4 +15,4 @@ This repository contains the trained models that are part of the manuscript, "Le
 Instructions for installing the **ALIGNN** package and loading a pre-trained model can be found here:  
 👉 [transfer-learning-material-properties](https://github.com/sai-mat-group/transfer-learning-material-properties)
 
-In case you use our models in your work, we will appreciate a citation to our work at [arXiv](https://arxiv.org/abs/2508.06436). If you utilise the migration barrier dataset also in your work, we will appreciate a citation to the manuscript describing the dataset compilation process at [arXiv](https://arxiv.org/abs/2508.06459).
+In case you use our models in your work, we will appreciate a citation to our work at [DoI](https://doi.org/10.1038/s41524-026-01972-8). If you utilise the migration barrier dataset also in your work, we will appreciate a citation to the manuscript describing the dataset compilation process at [DoI](https://doi.org/10.1038/s41597-025-06196-x).
